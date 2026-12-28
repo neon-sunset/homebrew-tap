@@ -1,6 +1,6 @@
 cask "dotheap" do
-  version "0.2.7"
-  sha256 "f4faf4ecc45538b03402192a0eddfeaf866a58e33d1e7983b0ad53362c2ae2ea"
+  version "0.3.0"
+  sha256 "261afea2558f007c30d576b2d76d068712af98a460c1f818671156dd00d5a03f"
 
   url "https://github.com/neon-sunset/dotheap/releases/download/v#{version}/dotheap-macos-arm64-bundle.tar.gz"
   name "Dotheap"
